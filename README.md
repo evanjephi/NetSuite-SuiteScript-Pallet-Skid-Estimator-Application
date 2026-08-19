@@ -1,1 +1,2 @@
 # NetSuite-SuiteScript-Pallet-Skid-Estimator-Application
+This application leverages SuiteScripts (User Event, Client Script, and Map/Reduce) to programmatically calculate total pallet allocations during the quotation and sales order stages. By utilizing item record metadata like packaging units, cubing logic, and weight constraints, the app injects estimated shipping configurations directly into the transaction record to streamline logistics planning
